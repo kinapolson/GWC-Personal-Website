@@ -1,0 +1,151 @@
+/* Text Styling */
+body {
+  background-color: white;
+}
+
+h2 {
+  color: #597A5C;
+}
+
+p {
+  color: black;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.bl {
+  padding: 2em;
+  text-align: center;
+}
+
+.photoTitle {
+  text-align: center;
+}
+
+.photoDate {
+  text-align: center;
+}
+
+section {
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+/* Image Styling */
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-height: 250px; 
+  border: 4px solid #597A5C;
+}
+
+#selfPic {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 2.5em;
+  max-height: 250px; 
+  border: 4px solid white;
+}
+
+/* Nav Bar */
+nav {
+  text-align: right;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+ul {
+  list-syle-type: none;
+  background-color: #597A5C;
+  overflow: hidden;
+  padding: 3em;
+}
+
+li {
+  display: inline;
+}
+
+li a {
+  border: 2px solid white;
+  border-radius: 0.5em;
+  text-decoration: none;
+  color: white;
+  font-size: 1.3em;
+  padding: 0.5em;
+}
+
+li a:hover {
+   background-color: #80A886;
+}
+
+/* Home Header */
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+header {
+  padding-top: 1em;
+  padding-bottom: 3em;
+  background: #597A5C;
+  text-align: center;
+  margin: 0
+}
+
+.hello {
+  color: white;
+  text-align: center;
+  font-family: 'Courier New', Courier, monospace;
+  padding-top: 0em;
+  padding-bottom: 0.5em;
+}
+
+.name {
+  color: white;
+}
+
+.pn {
+  color: white;
+  padding-bottom: 1.5em;
+}
+
+/* Portfolio Header */
+.pHeader {
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+  padding-top: 1em;
+  padding-bottom: 3em;
+  background: #597A5C;
+  text-align: center;
+  margin: 0
+}
+
+#climate-thumbnail {
+  margin-top: 0.5em;
+
+}
+
+.portHeader {
+  padding: 0.5em;
+  background-color: #597A5C;
+  margin-left: 20%;
+  margin-right: 20%;
+  margin-top: 2em;
+  color:white;
+  text-align: center;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.cpHeader {
+  text-align: center;
+  margin-top: 2em;
+  color:#597A5C;
+}
+
+.cpDescrip {
+  margin-top: 0.5em;
+  margin-left: 20%;
+  margin-right: 20%;
+  text-align: justify;
+}
+
